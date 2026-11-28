@@ -43,3 +43,7 @@ The `.gitignore` file contains four entries:
 - `.env` — a local environment file.
 
 These entries keep local Python and environment files out of version control.
+
+## Proposing changes
+
+Propose a change through a pull request against the `master` branch, the repository's default branch. Work on a separate branch, keep each pull request focused on one change, and keep statements in the README limited to what is actually in the repository.
