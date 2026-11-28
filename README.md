@@ -8,7 +8,18 @@ miniLLM-LAB is a repository for experiments with small language models. The name
 
 This repository is at the initial setup stage. Its first commit is "Initial project setup", and no application code, models, datasets, configuration files, or usage instructions have been committed yet.
 
-The only file committed so far is `.gitignore`.
+The files committed so far are `.gitignore` and `README.md`.
+
+## Getting started
+
+Clone the repository:
+
+```
+git clone https://github.com/pridegauravk/miniLLM-LAB.git
+```
+
+There is nothing to install or run after cloning: no application code, models, datasets, configuration files, or usage instructions have been committed yet. The default branch is `master`.
+
 ## Project structure
 
 ```
