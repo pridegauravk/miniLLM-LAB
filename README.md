@@ -47,3 +47,11 @@ These entries keep local Python and environment files out of version control.
 ## Proposing changes
 
 Propose a change through a pull request against the `master` branch, the repository's default branch. Work on a separate branch, keep each pull request focused on one change, and keep statements in the README limited to what is actually in the repository.
+
+## History
+
+- "Initial project setup" — the first commit, which added `.gitignore`.
+- Pull request #1 added the README, with an Overview and a Current status section.
+- Pull request #2 documented the project structure in the README.
+- Pull request #3 corrected the current status and added a Getting started section.
+- Pull request #4 documented how to propose changes.
