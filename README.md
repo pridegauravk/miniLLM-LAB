@@ -9,3 +9,26 @@ miniLLM-LAB is a repository for experiments with small language models. The name
 This repository is at the initial setup stage. Its first commit is "Initial project setup", and no application code, models, datasets, configuration files, or usage instructions have been committed yet.
 
 The only file committed so far is `.gitignore`.
+## Project structure
+
+```
+.
+├── .gitignore
+└── README.md
+```
+
+- `.gitignore` — lists files and directories that are not committed to the repository.
+- `README.md` — this file: an overview of the repository and its current state.
+
+There are no source-code directories, application files, or dependency files in the repository yet.
+
+### What `.gitignore` excludes
+
+The `.gitignore` file contains four entries:
+
+- `venv/` — a Python virtual environment directory.
+- `__pycache__/` — Python bytecode cache directories.
+- `*.pyc` — compiled Python files.
+- `.env` — a local environment file.
+
+These entries keep local Python and environment files out of version control.
